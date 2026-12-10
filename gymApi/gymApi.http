@@ -1,0 +1,22 @@
+@gymApi_HostAddress = http://localhost:5035
+
+### Tagok listázása
+GET {{gymApi_HostAddress}}/api/members
+Accept: application/json
+
+###
+
+### Egy tag lekérése
+GET {{gymApi_HostAddress}}/api/members/074cf39a-fbe6-57d2-b25c-0c42b5eab773
+Accept: application/json
+
+### Új tag létrehozása
+POST {{gymApi_HostAddress}}/api/members
+Content-Type: application/json
+
+{
+  "name": "Próba Tag",
+  "email": "proba.tag@edzo.hu",
+  "city": "Budapest",
+  "birthYear": 1990
+}
