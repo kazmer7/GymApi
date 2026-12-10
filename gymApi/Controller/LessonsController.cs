@@ -63,7 +63,7 @@ namespace gymApi.Controller
         }
 
         [HttpGet("byId")]
-        public async Task<IActionResult> GetLessonById([FromQuery] string id)
+        public async Task<IActionResult> GetLessonById([FromQuery] Guid id)
         {
             try
             {
@@ -83,7 +83,7 @@ namespace gymApi.Controller
         }
 
         [HttpPut("update")]
-        public async Task<IActionResult> UpdateLesson([FromQuery] string id, [FromBody] UpdateLessonDto dto)
+        public async Task<IActionResult> UpdateLesson([FromQuery] Guid id, [FromBody] UpdateLessonDto dto)
         {
             try
             {
@@ -110,7 +110,7 @@ namespace gymApi.Controller
         }
 
         [HttpDelete("deleteLesson")]
-        public async Task<IActionResult> DeleteLesson([FromQuery] string id)
+        public async Task<IActionResult> DeleteLesson([FromQuery] Guid id)
         {
             try
             {
