@@ -3,8 +3,8 @@
     public class MemberLessonDto
     {
 
-        public string MemberId { get; set; }
-        public string LessonId { get; set; }
+        public Guid MemberId { get; set; }
+        public Guid LessonId { get; set; }
 
     }
 }
