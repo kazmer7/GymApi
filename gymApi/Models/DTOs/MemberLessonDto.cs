@@ -2,5 +2,9 @@
 {
     public class MemberLessonDto
     {
+
+        public string MemberId { get; set; }
+        public string LessonId { get; set; }
+
     }
 }
